@@ -1,0 +1,36 @@
+{
+  "stage": "Post-hoc precision sensitivity on previously observed 480 samples",
+  "seed": 20261104,
+  "eta_grid": [
+    0.02,
+    0.1,
+    0.5,
+    2.0
+  ],
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "folds": 5,
+  "per_cell": 40,
+  "max_ratio": 256,
+  "protocol_sha256": "287aa36382457a8bab45a06d85be38b482932912dcad938f83447d53a5bc5891",
+  "source_sha256": "03c4a70fc46119655222550aa639a4480d1e68a3076b0c414a9397fb8d7a7f57",
+  "original_trial_sha256": "ede99bc34a562db3991ded9c1a1947b72daddbdc687ca29f1489855ce851cc63",
+  "completed": true,
+  "samples": 480,
+  "method_runs": 1920,
+  "successful_runs": 1920,
+  "failed_runs": 0,
+  "cv_candidate_rows": 15360,
+  "numerical_error_events": 0,
+  "benchmark_rows": 600,
+  "seconds": 140.2963322000578,
+  "warning": "Mise may be conditional on successful solves; run times are environment-dependent diagnostics, not general speed claims."
+}

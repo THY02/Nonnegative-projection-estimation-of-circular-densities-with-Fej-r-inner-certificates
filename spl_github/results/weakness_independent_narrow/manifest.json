@@ -1,0 +1,55 @@
+{
+  "seed": 2026102719,
+  "scenario": "narrow",
+  "repetitions": 20,
+  "sample_sizes": [
+    100,
+    500
+  ],
+  "folds": 5,
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "repair_ratios": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "eta": 0.1,
+  "inputs_sha256": {
+    "research/weakness_independent_narrow_protocol.md": "f2db997cbfbb72cabd58e6b34e344fe753f6fe083358a8e0672ca905c77f517c",
+    "code/weakness_independent_narrow.py": "7dca6a572daa7149c469452470f38ec6b2b74f42f7b2c453fb0bdf25e6c51b39",
+    "code/fair_baselines.py": "85c5b7c0262ee86c4cb76aea33586be169eed9fec096eb515a5fb6f85e21e177",
+    "code/certified_projection.py": "44f18620e3811ae1a98325d32634e2595c2b022c55ea6f5b12125d87925e83bb",
+    "code/certified_experiment.py": "d3d81aac26d8203da5f0d2938391319e2dea69194c6721c2e505ff800bc4681d",
+    "code/circular.py": "44b77500146fd240b79e39ad44ef2522b9e4d620f31718f12c4028cfeda0c495",
+    "code/separated_degree.py": "cb05512d89377aef65b1cdeee8aef5b08e4bae56215bfff60f78f5a3945b84ee"
+  },
+  "stage": "New random sample internal replication; design chosen after prior results.",
+  "completed": true,
+  "sample_cases": 40,
+  "final_fits": 240,
+  "unique_candidate_scores": 2640,
+  "fold_fits": 13200,
+  "failures": 0,
+  "seconds": 188.59122309996746,
+  "sdp_calls": 2048,
+  "sdp_analytic": 400,
+  "sdp_feasible_shortcuts": 0,
+  "sdp_status": {
+    "optimal": 1648
+  },
+  "sdp_max_psd_repair": 1.2916575874304107e-06,
+  "sdp_max_residual": 9.9805572448321e-08
+}

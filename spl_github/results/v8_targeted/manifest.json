@@ -1,0 +1,61 @@
+{
+  "seed": 2026102821,
+  "old_seed": 20261104,
+  "new_reps": 20,
+  "scenarios": [
+    "bimodal",
+    "narrow"
+  ],
+  "n_values": [
+    100,
+    500
+  ],
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "kde_grid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "folds": 5,
+  "source_sha256": {
+    "research/55_v8_validation_protocol.md": "d3fa59555d122ca8f1ec1f1b5d37e18e0540862ac1e367ebda24bcea26433f6c",
+    "code/v8_targeted_experiment.py": "7a197490195c7c563c6085c046f188ef85454e5d57ca63c789b9acbc34a9b43b",
+    "code/fair_baselines.py": "85c5b7c0262ee86c4cb76aea33586be169eed9fec096eb515a5fb6f85e21e177",
+    "code/certified_projection.py": "44f18620e3811ae1a98325d32634e2595c2b022c55ea6f5b12125d87925e83bb",
+    "code/certified_experiment.py": "d3d81aac26d8203da5f0d2938391319e2dea69194c6721c2e505ff800bc4681d",
+    "code/circular.py": "44b77500146fd240b79e39ad44ef2522b9e4d620f31718f12c4028cfeda0c495",
+    "code/simulation.py": "b23daecfab44a9f78d916fa7d64c94cd880f1ef27d7a4ea0a6e4b7dfc2ff9e3c",
+    "results/fair_baselines_20261104/trials.csv": "ede99bc34a562db3991ded9c1a1947b72daddbdc687ca29f1489855ce851cc63"
+  },
+  "scope": "Post-hoc design; old Fejer fits are reconstructed on saved 40 samples, new batch has 20 per cell.",
+  "completed": true,
+  "failures": 0,
+  "seconds": 127.65344090003055,
+  "sdp_calls": 3280,
+  "sdp_min_raw_eigenvalue": -5.502689434424427e-07,
+  "sdp_max_psd_repair": 1.0911294481452993e-06,
+  "sdp_max_solver_residual": 9.996955918483346e-08,
+  "rows": 960,
+  "candidate_scores": 7200
+}

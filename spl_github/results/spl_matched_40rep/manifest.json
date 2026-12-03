@@ -1,0 +1,19 @@
+{
+  "seed": 20261104,
+  "reps": 40,
+  "v8_old40_max_diff": 4.687222832089333e-15,
+  "scenarios": [
+    "smooth",
+    "bimodal",
+    "narrow",
+    "boundary",
+    "uniform",
+    "zero_cardioid"
+  ],
+  "methods": [
+    "certified",
+    "grid_repair_cv",
+    "sdp_cv",
+    "fejer_kde"
+  ]
+}

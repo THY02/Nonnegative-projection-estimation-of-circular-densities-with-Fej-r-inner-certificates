@@ -1,0 +1,32 @@
+{
+  "stage": "Post-hoc independent CV on 96 previously observed samples",
+  "seed": 20261104,
+  "replications_per_cell": 8,
+  "folds": 5,
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "ratios": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "protocol_sha256": "01b9d0b9991ebfbd7f5ea4efd5d5ae7a9ad5df1045aa327d3470c102f5e1d49f",
+  "source_sha256": "cfa4789d9c3256bfa3e02c2b19cda238c33d01309266b0cb5ac27f77c503e344",
+  "previous_trials_sha256": "ede99bc34a562db3991ded9c1a1947b72daddbdc687ca29f1489855ce851cc63",
+  "completed": true,
+  "attempted": 96,
+  "successful": 96,
+  "failures": 0,
+  "candidate_rows": 2784,
+  "fold_fits": 13920,
+  "seconds": 78.7634948999621
+}

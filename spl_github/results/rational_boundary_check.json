@@ -1,0 +1,581 @@
+{
+  "passed": true,
+  "arithmetic": "Python exact integers and fractions; rational Taylor/Machin bounds",
+  "input_model": "Reconstructed binary64 coefficients treated as exact real numbers",
+  "cases": 3,
+  "comparisons": 12,
+  "min_density_lower": 0.017995230170500975,
+  "min_inner_slack_lower": 9.999387598819204e-12,
+  "minimum_bound_margin": 6.366200261089302e-13,
+  "timings_file_sha256": "2863b3bf9cec251d0dfdeba5dd30f8eb8848245a332fdbc697b0e14d1f02919b",
+  "details": [
+    {
+      "scenario": "smooth",
+      "n": 500,
+      "rep": 9,
+      "r": 3,
+      "eta": 0.02,
+      "D": 12,
+      "continuous_density_lower": 0.017995230170500975,
+      "inner_node_slack_lower": 1.0000018918865452e-11,
+      "actual_squared_l2_upper": 3.122994801200882e-05,
+      "recorded_bound": 3.1229948648659825e-05,
+      "bound_minus_upper_lower": 6.366510053128882e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.16d676962795fp-1",
+          "-0x1.e5039fb7fe77fp-2"
+        ],
+        [
+          "0x1.282b9fe50feaap-4",
+          "-0x1.486eecc2b3c1ap-2"
+        ],
+        [
+          "-0x1.ea60cb06d6804p-6",
+          "-0x1.7f6bf4e1aecb9p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.14ae18c5e4c02p-1",
+          "-0x1.e00841b1fea20p-2"
+        ],
+        [
+          "0x1.2aa072fae92b9p-4",
+          "-0x1.4d9530120e5c7p-2"
+        ],
+        [
+          "-0x1.df91f70ccd8e0p-6",
+          "-0x1.68c3998437ffap-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.05f9cdd6473bap-15"
+    },
+    {
+      "scenario": "smooth",
+      "n": 500,
+      "rep": 9,
+      "r": 3,
+      "eta": 0.1,
+      "D": 12,
+      "continuous_density_lower": 0.017995230170500975,
+      "inner_node_slack_lower": 1.0000018918865452e-11,
+      "actual_squared_l2_upper": 3.122994801200882e-05,
+      "recorded_bound": 3.1229948648659825e-05,
+      "bound_minus_upper_lower": 6.366510053128882e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.16d676962795fp-1",
+          "-0x1.e5039fb7fe77fp-2"
+        ],
+        [
+          "0x1.282b9fe50feaap-4",
+          "-0x1.486eecc2b3c1ap-2"
+        ],
+        [
+          "-0x1.ea60cb06d6804p-6",
+          "-0x1.7f6bf4e1aecb9p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.14ae18c5e4c02p-1",
+          "-0x1.e00841b1fea20p-2"
+        ],
+        [
+          "0x1.2aa072fae92b9p-4",
+          "-0x1.4d9530120e5c7p-2"
+        ],
+        [
+          "-0x1.df91f70ccd8e0p-6",
+          "-0x1.68c3998437ffap-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.05f9cdd6473bap-15"
+    },
+    {
+      "scenario": "smooth",
+      "n": 500,
+      "rep": 9,
+      "r": 3,
+      "eta": 0.5,
+      "D": 6,
+      "continuous_density_lower": 0.017995230170500975,
+      "inner_node_slack_lower": 9.99992795454353e-12,
+      "actual_squared_l2_upper": 0.0003464689211053632,
+      "recorded_bound": 0.0003464689217423295,
+      "bound_minus_upper_lower": 6.369663086852872e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.16d676962795fp-1",
+          "-0x1.e5039fb7fe77fp-2"
+        ],
+        [
+          "0x1.282b9fe50feaap-4",
+          "-0x1.486eecc2b3c1ap-2"
+        ],
+        [
+          "-0x1.ea60cb06d6804p-6",
+          "-0x1.7f6bf4e1aecb9p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.14a51bc1c3fc4p-1",
+          "-0x1.cc92ffb329dc2p-2"
+        ],
+        [
+          "0x1.0d713e79b8502p-4",
+          "-0x1.4c4a6ae7d9568p-2"
+        ],
+        [
+          "-0x1.2b0498fb83732p-5",
+          "-0x1.2d72715a771bfp-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.6b4c8b01e6367p-12"
+    },
+    {
+      "scenario": "smooth",
+      "n": 500,
+      "rep": 9,
+      "r": 3,
+      "eta": 2.0,
+      "D": 6,
+      "continuous_density_lower": 0.017995230170500975,
+      "inner_node_slack_lower": 9.99992795454353e-12,
+      "actual_squared_l2_upper": 0.0003464689211053632,
+      "recorded_bound": 0.0003464689217423295,
+      "bound_minus_upper_lower": 6.369663086852872e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.16d676962795fp-1",
+          "-0x1.e5039fb7fe77fp-2"
+        ],
+        [
+          "0x1.282b9fe50feaap-4",
+          "-0x1.486eecc2b3c1ap-2"
+        ],
+        [
+          "-0x1.ea60cb06d6804p-6",
+          "-0x1.7f6bf4e1aecb9p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.14a51bc1c3fc4p-1",
+          "-0x1.cc92ffb329dc2p-2"
+        ],
+        [
+          "0x1.0d713e79b8502p-4",
+          "-0x1.4c4a6ae7d9568p-2"
+        ],
+        [
+          "-0x1.2b0498fb83732p-5",
+          "-0x1.2d72715a771bfp-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.6b4c8b01e6367p-12"
+    },
+    {
+      "scenario": "bimodal",
+      "n": 500,
+      "rep": 1,
+      "r": 6,
+      "eta": 0.02,
+      "D": 24,
+      "continuous_density_lower": 0.03603763100752277,
+      "inner_node_slack_lower": 9.999971930173932e-12,
+      "actual_squared_l2_upper": 2.5157145440636792e-06,
+      "recorded_bound": 2.5157151806859674e-06,
+      "bound_minus_upper_lower": 6.366222879875861e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.d3bd3a7648195p-4",
+          "-0x1.36791dded7a23p-3"
+        ],
+        [
+          "0x1.a8c167ab82b14p-2",
+          "-0x1.cc7456d5768b2p-2"
+        ],
+        [
+          "-0x1.80330a32dba16p-4",
+          "0x1.704f06e3e6c76p-7"
+        ],
+        [
+          "0x1.ed75a77874bcbp-5",
+          "-0x1.943ac6935ccf0p-3"
+        ],
+        [
+          "0x1.09fa34f822d2bp-6",
+          "0x1.d31b43179134cp-5"
+        ],
+        [
+          "0x1.747b55398570ap-8",
+          "-0x1.0e5ec281812c3p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.d088f7dcbb494p-4",
+          "-0x1.373f574727b4ep-3"
+        ],
+        [
+          "0x1.a90e7bdc8f7b2p-2",
+          "-0x1.cb49bfdbe25f0p-2"
+        ],
+        [
+          "-0x1.80518b8e9e985p-4",
+          "0x1.49ab326e92803p-7"
+        ],
+        [
+          "0x1.e6ca8a59aa82cp-5",
+          "-0x1.92e9bd36bc292p-3"
+        ],
+        [
+          "0x1.21076fc02c094p-6",
+          "0x1.cf909839a4cf3p-5"
+        ],
+        [
+          "0x1.30deba6d5301dp-8",
+          "-0x1.0f6d5b90b85bcp-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.51a750bf27603p-19"
+    },
+    {
+      "scenario": "bimodal",
+      "n": 500,
+      "rep": 1,
+      "r": 6,
+      "eta": 0.1,
+      "D": 12,
+      "continuous_density_lower": 0.03603763100752277,
+      "inner_node_slack_lower": 9.999387598819204e-12,
+      "actual_squared_l2_upper": 0.00029308569981456757,
+      "recorded_bound": 0.00029308570045148046,
+      "bound_minus_upper_lower": 6.369128907179904e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.d3bd3a7648195p-4",
+          "-0x1.36791dded7a23p-3"
+        ],
+        [
+          "0x1.a8c167ab82b14p-2",
+          "-0x1.cc7456d5768b2p-2"
+        ],
+        [
+          "-0x1.80330a32dba16p-4",
+          "0x1.704f06e3e6c76p-7"
+        ],
+        [
+          "0x1.ed75a77874bcbp-5",
+          "-0x1.943ac6935ccf0p-3"
+        ],
+        [
+          "0x1.09fa34f822d2bp-6",
+          "0x1.d31b43179134cp-5"
+        ],
+        [
+          "0x1.747b55398570ap-8",
+          "-0x1.0e5ec281812c3p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.b3b1be4a0780ep-4",
+          "-0x1.2a448ecf49209p-3"
+        ],
+        [
+          "0x1.9a81ca9111e48p-2",
+          "-0x1.bf8df195e4c4bp-2"
+        ],
+        [
+          "-0x1.64cc8f8059c84p-4",
+          "-0x1.f1710f0652847p-12"
+        ],
+        [
+          "0x1.b1cecfc8d3971p-5",
+          "-0x1.8b064975e05bap-3"
+        ],
+        [
+          "0x1.7890ba34bbca4p-6",
+          "0x1.69e935e05b913p-5"
+        ],
+        [
+          "0x1.caf423a5b2094p-9",
+          "-0x1.130a284bb9edbp-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.335297f94ce88p-12"
+    },
+    {
+      "scenario": "bimodal",
+      "n": 500,
+      "rep": 1,
+      "r": 6,
+      "eta": 0.5,
+      "D": 12,
+      "continuous_density_lower": 0.03603763100752277,
+      "inner_node_slack_lower": 9.999387598819204e-12,
+      "actual_squared_l2_upper": 0.00029308569981456757,
+      "recorded_bound": 0.00029308570045148046,
+      "bound_minus_upper_lower": 6.369128907179904e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.d3bd3a7648195p-4",
+          "-0x1.36791dded7a23p-3"
+        ],
+        [
+          "0x1.a8c167ab82b14p-2",
+          "-0x1.cc7456d5768b2p-2"
+        ],
+        [
+          "-0x1.80330a32dba16p-4",
+          "0x1.704f06e3e6c76p-7"
+        ],
+        [
+          "0x1.ed75a77874bcbp-5",
+          "-0x1.943ac6935ccf0p-3"
+        ],
+        [
+          "0x1.09fa34f822d2bp-6",
+          "0x1.d31b43179134cp-5"
+        ],
+        [
+          "0x1.747b55398570ap-8",
+          "-0x1.0e5ec281812c3p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.b3b1be4a0780ep-4",
+          "-0x1.2a448ecf49209p-3"
+        ],
+        [
+          "0x1.9a81ca9111e48p-2",
+          "-0x1.bf8df195e4c4bp-2"
+        ],
+        [
+          "-0x1.64cc8f8059c84p-4",
+          "-0x1.f1710f0652847p-12"
+        ],
+        [
+          "0x1.b1cecfc8d3971p-5",
+          "-0x1.8b064975e05bap-3"
+        ],
+        [
+          "0x1.7890ba34bbca4p-6",
+          "0x1.69e935e05b913p-5"
+        ],
+        [
+          "0x1.caf423a5b2094p-9",
+          "-0x1.130a284bb9edbp-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.335297f94ce88p-12"
+    },
+    {
+      "scenario": "bimodal",
+      "n": 500,
+      "rep": 1,
+      "r": 6,
+      "eta": 2.0,
+      "D": 12,
+      "continuous_density_lower": 0.03603763100752277,
+      "inner_node_slack_lower": 9.999387598819204e-12,
+      "actual_squared_l2_upper": 0.00029308569981456757,
+      "recorded_bound": 0.00029308570045148046,
+      "bound_minus_upper_lower": 6.369128907179904e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.d3bd3a7648195p-4",
+          "-0x1.36791dded7a23p-3"
+        ],
+        [
+          "0x1.a8c167ab82b14p-2",
+          "-0x1.cc7456d5768b2p-2"
+        ],
+        [
+          "-0x1.80330a32dba16p-4",
+          "0x1.704f06e3e6c76p-7"
+        ],
+        [
+          "0x1.ed75a77874bcbp-5",
+          "-0x1.943ac6935ccf0p-3"
+        ],
+        [
+          "0x1.09fa34f822d2bp-6",
+          "0x1.d31b43179134cp-5"
+        ],
+        [
+          "0x1.747b55398570ap-8",
+          "-0x1.0e5ec281812c3p-4"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.b3b1be4a0780ep-4",
+          "-0x1.2a448ecf49209p-3"
+        ],
+        [
+          "0x1.9a81ca9111e48p-2",
+          "-0x1.bf8df195e4c4bp-2"
+        ],
+        [
+          "-0x1.64cc8f8059c84p-4",
+          "-0x1.f1710f0652847p-12"
+        ],
+        [
+          "0x1.b1cecfc8d3971p-5",
+          "-0x1.8b064975e05bap-3"
+        ],
+        [
+          "0x1.7890ba34bbca4p-6",
+          "0x1.69e935e05b913p-5"
+        ],
+        [
+          "0x1.caf423a5b2094p-9",
+          "-0x1.130a284bb9edbp-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.335297f94ce88p-12"
+    },
+    {
+      "scenario": "zero_cardioid",
+      "n": 500,
+      "rep": 4,
+      "r": 2,
+      "eta": 0.02,
+      "D": 16,
+      "continuous_density_lower": 0.04956657339011701,
+      "inner_node_slack_lower": 9.999881533499394e-12,
+      "actual_squared_l2_upper": 2.5372541127626764e-07,
+      "recorded_bound": 2.5372604789629373e-07,
+      "bound_minus_upper_lower": 6.366200261089302e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.6f11a7a2a85fbp-2",
+          "-0x1.7afc0bf15c4b9p-2"
+        ],
+        [
+          "-0x1.5464dc2bba62ep-5",
+          "-0x1.8c34c6ed93ba1p-5"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.6e8360894b127p-2",
+          "-0x1.7ab2b287b0609p-2"
+        ],
+        [
+          "-0x1.514c88433a004p-5",
+          "-0x1.908d721ac6ab7p-5"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.106faf5b0a2cfp-22"
+    },
+    {
+      "scenario": "zero_cardioid",
+      "n": 500,
+      "rep": 4,
+      "r": 2,
+      "eta": 0.1,
+      "D": 8,
+      "continuous_density_lower": 0.04956657339011701,
+      "inner_node_slack_lower": 1.0000163622224361e-11,
+      "actual_squared_l2_upper": 9.951253403689484e-05,
+      "recorded_bound": 9.951253467361413e-05,
+      "bound_minus_upper_lower": 6.367192815291451e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.6f11a7a2a85fbp-2",
+          "-0x1.7afc0bf15c4b9p-2"
+        ],
+        [
+          "-0x1.5464dc2bba62ep-5",
+          "-0x1.8c34c6ed93ba1p-5"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.64ee9fe4d4fc0p-2",
+          "-0x1.74b5459eadefdp-2"
+        ],
+        [
+          "-0x1.23ce2c842c825p-5",
+          "-0x1.edc906bd4487fp-5"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.a162c53eeb20fp-14"
+    },
+    {
+      "scenario": "zero_cardioid",
+      "n": 500,
+      "rep": 4,
+      "r": 2,
+      "eta": 0.5,
+      "D": 4,
+      "continuous_density_lower": 0.04956657339011701,
+      "inner_node_slack_lower": 9.999924436149716e-12,
+      "actual_squared_l2_upper": 0.0004755431804807801,
+      "recorded_bound": 0.0004755431811178755,
+      "bound_minus_upper_lower": 6.370954120377616e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.6f11a7a2a85fbp-2",
+          "-0x1.7afc0bf15c4b9p-2"
+        ],
+        [
+          "-0x1.5464dc2bba62ep-5",
+          "-0x1.8c34c6ed93ba1p-5"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.58c0e1f5e3ea1p-2",
+          "-0x1.72dcc4833217bp-2"
+        ],
+        [
+          "-0x1.24b25eb258eecp-6",
+          "-0x1.1783cf10f9bc6p-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.f2a4a692610b6p-12"
+    },
+    {
+      "scenario": "zero_cardioid",
+      "n": 500,
+      "rep": 4,
+      "r": 2,
+      "eta": 2.0,
+      "D": 4,
+      "continuous_density_lower": 0.04956657339011701,
+      "inner_node_slack_lower": 9.999924436149716e-12,
+      "actual_squared_l2_upper": 0.0004755431804807801,
+      "recorded_bound": 0.0004755431811178755,
+      "bound_minus_upper_lower": 6.370954120377616e-13,
+      "target_binary64_hex": [
+        [
+          "0x1.6f11a7a2a85fbp-2",
+          "-0x1.7afc0bf15c4b9p-2"
+        ],
+        [
+          "-0x1.5464dc2bba62ep-5",
+          "-0x1.8c34c6ed93ba1p-5"
+        ]
+      ],
+      "output_binary64_hex": [
+        [
+          "0x1.58c0e1f5e3ea1p-2",
+          "-0x1.72dcc4833217bp-2"
+        ],
+        [
+          "-0x1.24b25eb258eecp-6",
+          "-0x1.1783cf10f9bc6p-4"
+        ]
+      ],
+      "bound_binary64_hex": "0x1.f2a4a692610b6p-12"
+    }
+  ]
+}

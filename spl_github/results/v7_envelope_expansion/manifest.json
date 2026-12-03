@@ -1,0 +1,49 @@
+{
+  "seed": 2026102807,
+  "scenarios": [
+    "smooth",
+    "bimodal",
+    "narrow",
+    "boundary",
+    "uniform",
+    "zero_cardioid"
+  ],
+  "n_values": [
+    100,
+    500
+  ],
+  "reps_per_cell": 100,
+  "K": 5,
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "eta": 0.1,
+  "max_ratio": 256,
+  "grid_N": 257,
+  "stage": "new random samples, post-hoc design after old results; not blinded preregistration",
+  "hashes": {
+    "research/52_v7_expansion_protocol.md": "bd1b163443ee0ceb39db19945f7f98a2fb41798ecbc671338d13b2f5526e3118",
+    "code/v7_envelope_expansion.py": "0719775efcc6ad9e1b5ccd74789c9ab91714ad2579974fc765cbc5965198abc8",
+    "code/certified_projection.py": "44f18620e3811ae1a98325d32634e2595c2b022c55ea6f5b12125d87925e83bb",
+    "code/certified_experiment.py": "d3d81aac26d8203da5f0d2938391319e2dea69194c6721c2e505ff800bc4681d",
+    "code/circular.py": "44b77500146fd240b79e39ad44ef2522b9e4d620f31718f12c4028cfeda0c495",
+    "code/fair_baselines.py": "85c5b7c0262ee86c4cb76aea33586be169eed9fec096eb515a5fb6f85e21e177",
+    "code/simulation.py": "b23daecfab44a9f78d916fa7d64c94cd880f1ef27d7a4ea0a6e4b7dfc2ff9e3c"
+  },
+  "completed": true,
+  "attempted": 1200,
+  "successful_cases": 1200,
+  "failed_cases": 0,
+  "trials": 3600,
+  "candidate_rows": 9600,
+  "fold_fits": 48000,
+  "seconds": 97.55632329999935,
+  "limitation": "100 samples per cell; design followed inspection of prior results; floating-point envelope is not a formal interval certificate."
+}

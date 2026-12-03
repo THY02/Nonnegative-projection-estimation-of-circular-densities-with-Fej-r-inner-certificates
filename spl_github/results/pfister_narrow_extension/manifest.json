@@ -1,0 +1,40 @@
+{
+  "stage": "Post-hoc expansion after observing narrow results",
+  "seed": 20261104,
+  "replications_per_cell": 8,
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12
+  ],
+  "additional_ratios": [
+    32,
+    64
+  ],
+  "full_ratios": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "folds": 5,
+  "protocol_sha256": "251cc0a94c29eacd69629042064c2079394a59124a46e649d0f4637cfe8cedcc",
+  "source_sha256": "9cfcb8291ddbadde650fe05a73f1717c52363598e129afd200a822f0f24217bf",
+  "engine_sha256": "cfa4789d9c3256bfa3e02c2b19cda238c33d01309266b0cb5ac27f77c503e344",
+  "previous_trials_sha256": "c1552456e8a65085c8e5645621ea49abb2e3a28d30fe9eda95ed98dc76345647",
+  "previous_tuning_sha256": "8050b05548511ebb23d27dfe7d5ce40e401062e656ca992ff2a61c87ac43fe93",
+  "completed": true,
+  "attempted": 16,
+  "success": 16,
+  "failures": 0,
+  "new_candidates": 224,
+  "new_fold_fits": 1120,
+  "seconds": 85.76825289998669
+}

@@ -1,0 +1,33 @@
+{
+  "seed": 20261104,
+  "repetitions": 40,
+  "scenario": "narrow",
+  "rgrid": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "protocol_sha256": "d1c2e08c8ad690cddcf74807db5ee105068e897007b87c3dac1e98c6012e35b3",
+  "source_sha256": "d6b9909a3aa7ee61c9a8a9dda24a1403c7a56cbdcade0f743fd6d32fce9fcaf4",
+  "note": "Post-hoc sensitivity using the same samples/folds, not an independent experiment.",
+  "completed": true,
+  "final_fits": 160,
+  "candidate_scores": 1600,
+  "failures": 0,
+  "sdp_calls": 880,
+  "sdp_analytic": 0,
+  "sdp_feasible_shortcut": 0,
+  "sdp_status": {
+    "optimal": 880
+  },
+  "sdp_max_psd_repair": 1.4888254978760266e-06,
+  "sdp_max_solver_residual": 9.980585879146223e-08,
+  "seconds": 133.55397380003706
+}
